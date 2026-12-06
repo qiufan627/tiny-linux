@@ -1,0 +1,4 @@
+#!/bin/sh
+[ -n "$ip" ] && ip addr add $ip/$subnet dev $interface
+[ -n "$router" ] && ip route add default via $router
+[ -n "$dns" ] && echo "nameserver $dns" > /etc/resolv.conf
