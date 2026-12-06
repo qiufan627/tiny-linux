@@ -45,6 +45,7 @@ VBoxManage convertdd "待转换镜像的路径" "转换完成后.vdi文件的路
 
 ## 更新日志
 **v0.11**
+
 增加了静态编译的`apk`包管理器和`ifupdown-ng`以支持联网功能
 - 此版本已支持`http`和`https`网址
 - **注意** ：虽然安装了apk包管理器但并不能直接使用`apk`命令进行包管理，需要先进入`/bin`并且用`./apk.static`管理软件包
