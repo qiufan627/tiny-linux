@@ -50,7 +50,7 @@ VBoxManage convertdd "待转换镜像的路径" "转换完成后.vdi文件的路
 所以它**并不具备**真正的init所具有的职能，仅仅是负责挂载、交接的脚本，所以此系统**不适合长期运行**
 
 ## 更新日志
->（详细信息见CHANGELOG.md）
+>详细信息见[CHANGELOG.md](./CHANGELOG.md)
 
 **v0.11**
 
