@@ -69,5 +69,5 @@ VBoxManage convertdd "待转换镜像的路径" "转换完成后.vdi文件的路
 ```bash
 useradd -D -s /bin/sh /home/你的用户名 你在登录时的用户名
 ```
-创建，创建后使用`passwd 用户名`设定登录密码，默认状态下｀root｀用户**没有密码**，需要的请输入`passwd root`设置
+创建，创建后使用`passwd 用户名`设定登录密码，默认状态下`root`用户**没有密码**，需要的请输入`passwd root`设置
 >设置后**请牢记自己的密码**
