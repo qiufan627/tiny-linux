@@ -135,7 +135,7 @@ rc-update add <服务名> <运行级>
 ***非常感谢你可以听我在这废话半天，希望这些文字能对你有所启发***
 
 当前系统增加了以下软件包
-- sudo
-- apk-tools
-- openrc
-- alpine-baselayout
+>- sudo
+>- apk-tools
+>- openrc
+>- alpine-baselayout
