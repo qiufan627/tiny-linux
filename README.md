@@ -73,3 +73,4 @@ useradd -D -s /bin/sh /home/你的用户名 你在登录时的用户名
 >设置后**请牢记自己的密码**
 - 由于配置好了`openrc`，当前版本已注册开机拉起eth0的服务，无需输入`ifup eth0`
 - 当前版本`init`脚本并没有删除，被用于作为`rescue`模式的初始化方式放在原位以防`busybox init`初始化失败
+- `/bin/apk.static`文件并没有删除，可以作为`apk`命令失效时的保底正常使用
