@@ -9,8 +9,8 @@
 
 >当前系统安装了以下软件包
 >- file
->- apline-keys
->- ca-certificates-boundle
+>- alpine-keys
+>- ca-certificates-bundle
 
 
 
